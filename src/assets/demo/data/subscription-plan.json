@@ -1,0 +1,79 @@
+{
+  "data": [
+    {
+      "subscriptionPlanGuid": "a1b2c3d4-e5f6-7890-1234-56789abcdef0",
+      "key": "basic_plan",
+      "name": "Basic Plan",
+      "description": "This is the basic subscription plan.",
+      "durationType": "Months",
+      "durationValue": 1,
+      "currency": "USD",
+      "price": 9.99,
+      "whiteLabel": false,
+      "apiAccess": false,
+      "status": "Active",
+      "createdDate": "2025-12-11T12:20:00Z",
+      "lastModified": "2025-12-11T12:20:00Z"
+    },
+    {
+      "subscriptionPlanGuid": "b2c3d4e5-f6a7-8901-2345-6789abcdef01",
+      "key": "pro_plan",
+      "name": "Pro Plan",
+      "description": "Professional plan with API access and white-label features.",
+      "durationType": "Months",
+      "durationValue": 12,
+      "currency": "USD",
+      "price": 99.99,
+      "whiteLabel": true,
+      "apiAccess": true,
+      "status": "Active",
+      "createdDate": "2025-12-11T12:20:00Z",
+      "lastModified": "2025-12-11T12:20:00Z"
+    },
+    {
+      "subscriptionPlanGuid": "c3d4e5f6-a7b8-9012-3456-789abcdef012",
+      "key": "lifetime_plan",
+      "name": "Lifetime Plan",
+      "description": "One-time payment for lifetime access.",
+      "durationType": "Lifetime",
+      "durationValue": 0,
+      "currency": "USD",
+      "price": 499.99,
+      "whiteLabel": true,
+      "apiAccess": true,
+      "status": "Active",
+      "createdDate": "2025-12-11T12:20:00Z",
+      "lastModified": "2025-12-11T12:20:00Z"
+    },
+    {
+      "subscriptionPlanGuid": "c3d4e5f6-a7b8-9012-3456-789abcdef013",
+      "key": "lifetime_plan",
+      "name": "Lifetime Plan",
+      "description": "One-time payment for lifetime access.",
+      "durationType": "Lifetime",
+      "durationValue": 0,
+      "currency": "USD",
+      "price": 499.99,
+      "whiteLabel": true,
+      "apiAccess": true,
+      "status": "Active",
+      "createdDate": "2025-12-11T12:20:00Z",
+      "lastModified": "2025-12-11T12:20:00Z"
+    },
+    {
+      "subscriptionPlanGuid": "c3d4e5f6-a7b8-9012-3456-789abcdef014",
+      "key": "lifetime_plan",
+      "name": "Lifetime Plan",
+      "description": "One-time payment for lifetime access.",
+      "durationType": "Lifetime",
+      "durationValue": 0,
+      "currency": "USD",
+      "price": 499.99,
+      "whiteLabel": true,
+      "apiAccess": true,
+      "status": "Active",
+      "createdDate": "2025-12-11T12:20:00Z",
+      "lastModified": "2025-12-11T12:20:00Z"
+    }
+  ]
+}

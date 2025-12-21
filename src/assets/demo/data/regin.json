@@ -1,0 +1,10 @@
+{
+    "data": [ 
+        {"name": "Amhara", "code": "03"}, 
+        {"name": "Tgriy", "code": "oromiya"}, 
+        {"name": "Addis abbeba", "code": "DZ"}, 
+        {"name": "Dridewa", "code": "AS"}, 
+        {"name": "Oromiya", "code": "AD"}
+       
+    ]
+}

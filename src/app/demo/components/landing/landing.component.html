@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LoadTon – Ethiopia's #1 Freight Marketplace</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/primeicons/primeicons.css"/>
+  <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="bg-gradient-to-br from-orange-50 via-white to-blue-50 text-gray-900">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-xl shadow-lg border-b border-gray-100" x-data="{ open: false }">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+      <a href="#" class="flex items-center gap-4">
+        <img src="assets/images/loadzap-logo.png" alt="LoadZap Logo" class="h-12">
+        <div>
+          <h1 class="text-3xl font-black text-orange-600 tracking-tight">LoadTon</h1>
+          <p class="text-xs text-gray-600 font-medium -mt-1">Ethiopia's Smart Freight Marketplace</p>
+        </div>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex items-center gap-10">
+        <a href="/#/main/dashboard" class="hover:text-orange-600 font-semibold text-gray-700 text-lg">Admin Page</a>
+        <a href="#how-it-works" class="hover:text-orange-600 font-semibold text-gray-700 text-lg">How It Works</a>
+        <a href="#pricing" class="hover:text-orange-600 font-semibold text-gray-700 text-lg">Pricing</a>
+
+        <button class="px-7 py-3 border-2 border-gray-300 rounded-full font-bold hover:border-orange-600 transition">
+          Login
+        </button>
+
+        <button class="px-10 py-3 bg-orange-600 text-white rounded-full font-bold shadow-xl hover:bg-orange-700 hover:scale-105 transition">
+          Post Load Free
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button class="lg:hidden text-3xl focus:outline-none">
+        <i class="pi pi-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="lg:hidden bg-white w-full shadow-lg flex flex-col gap-4 px-6 py-6 border-t border-gray-200 transition-all duration-300">
+      <a href="#features" class="font-semibold text-gray-700 hover:text-orange-600">Features</a>
+      <a href="#how-it-works" class="font-semibold text-gray-700 hover:text-orange-600">How It Works</a>
+      <a href="#pricing" class="font-semibold text-gray-700 hover:text-orange-600">Avliable Track</a>
+      <button class="px-6 py-3 bg-orange-600 text-white rounded-full font-bold">Post Load Free</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="pt-36 pb-28 relative overflow-hidden">
+
+    <!-- Background Animations -->
+    <div class="absolute inset-0 pointer-events-none">
+      <img src="assets/animations/truck-left.svg" class="absolute top-40 -left-20 w-96 opacity-30 animate-truck-left" alt="">
+      <img src="assets/animations/truck-right.svg" class="absolute bottom-10 -right-40 w-[500px] opacity-40 animate-truck-right" alt="">
+      <img src="assets/animations/loader-person.svg" class="absolute bottom-20 left-10 w-48 opacity-50 animate-bounce-slow" alt="">
+      <img src="assets/animations/truck-owner-phone.svg" class="absolute top-56 right-20 w-64 opacity-60 animate-float" alt="">
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center relative">
+
+      <!-- Text Side -->
+      <div>
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-snug">
+          Move Goods Across Ethiopia  
+          <span class="text-orange-600">Smarter & Faster</span>
+        </h1>
+
+        <p class="text-lg text-gray-600 mt-6 max-w-lg">
+          LoadTon connects shippers with verified truck owners.  
+          Enterprise-grade tracking, bidding, and logistics automation.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row gap-5 mt-10">
+          <button class="px-8 py-4 bg-orange-600 text-white text-lg font-semibold rounded-xl shadow-lg hover:bg-orange-700 hover:scale-105 transition">
+            Post Your First Load
+          </button>
+
+          <button class="px-8 py-4 bg-white text-orange-600 border border-orange-600 text-lg font-semibold rounded-xl hover:bg-orange-50 transition">
+            I’m a Truck Owner →
+          </button>
+        </div>
+      </div>
+
+      <!-- Image Side -->
+      <div class="relative">
+        <div class="absolute inset-0 bg-white/40 backdrop-blur-xl rounded-3xl shadow-2xl border border-white/60"></div>
+        <img src="assets/animations/loader-person.scg" loading="lazy" class="relative w-full rounded-3xl shadow-2xl border border-gray-200 animate-float-slow" alt="LoadZap Dashboard Mockup">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="py-28 px-6 bg-white">
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="text-5xl font-extrabold text-gray-900">Why Ethiopia Trusts LoadZap</h2>
+      <p class="text-xl text-gray-600 mt-4">Built for Ethiopian roads, businesses & drivers</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto mt-20">
+      <div class="bg-white p-10 rounded-3xl shadow-xl border border-orange-200 hover:-translate-y-3 transition-all">
+        <i class="pi pi-bolt text-4xl text-orange-600"></i>
+        <h3 class="text-2xl font-bold mt-6">Instant Bids</h3>
+        <p class="text-gray-600 mt-4 text-lg">Get 10+ bids in under 10 minutes</p>
+      </div>
+
+      <div class="bg-white p-10 rounded-3xl shadow-xl border border-blue-200 hover:-translate-y-3 transition-all">
+        <i class="pi pi-shield text-4xl text-blue-600"></i>
+        <h3 class="text-2xl font-bold mt-6">Verified Owners</h3>
+        <p class="text-gray-600 mt-4 text-lg">Only KYC-verified truck owners</p>
+      </div>
+
+      <div class="bg-white p-10 rounded-3xl shadow-xl border border-green-200 hover:-translate-y-3 transition-all">
+        <i class="pi pi-map-marker text-4xl text-green-600"></i>
+        <h3 class="text-2xl font-bold mt-6">Real-Time GPS</h3>
+        <p class="text-gray-600 mt-4 text-lg">Live tracking from pickup to delivery</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how-it-works" class="py-32 px-6 bg-gray-50">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-5xl font-black text-gray-900">How LoadZap Works</h2>
+      <p class="text-2xl text-gray-600 mt-6">Simple. Fast. Transparent.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-16 max-w-6xl mx-auto mt-24">
+      <div class="text-center">
+        <div class="w-36 h-36 mx-auto bg-orange-100 rounded-full flex items-center justify-center text-7xl font-black text-orange-600 shadow-xl">1</div>
+        <h3 class="text-3xl font-bold mt-10">Post Your Load</h3>
+        <p class="text-gray-600 mt-6 text-lg">Pickup, drop, weight & material — 20 seconds</p>
+      </div>
+      <div class="text-center">
+        <div class="w-36 h-36 mx-auto bg-orange-100 rounded-full flex items-center justify-center text-7xl font-black text-orange-600 shadow-xl">2</div>
+        <h3 class="text-3xl font-bold mt-10">Get Best Bids</h3>
+        <p class="text-gray-600 mt-6 text-lg">Compare prices & ratings instantly</p>
+      </div>
+      <div class="text-center">
+        <div class="w-36 h-36 mx-auto bg-orange-100 rounded-full flex items-center justify-center text-7xl font-black text-orange-600 shadow-xl">3</div>
+        <h3 class="text-3xl font-bold mt-10">Track & Get Paid</h3>
+        <p class="text-gray-600 mt-6 text-lg">Live GPS + payment in 24hrs</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="py-32 px-6 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-5xl md:text-7xl font-black text-gray-900">Honest Pricing. No Hidden Fees.</h2>
+      <p class="text-2xl text-gray-600 mt-6">Pay only when you book a load</p>
+
+      <div class="mt-20 bg-gradient-to-br from-orange-50 to-white rounded-3xl shadow-2xl overflow-hidden border-8 border-orange-600 relative">
+        <div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-orange-600 text-white px-12 py-4 rounded-full font-bold text-xl shadow-2xl">
+          #1 IN ETHIOPIA
+        </div>
+
+        <div class="p-16 pt-24">
+          <h3 class="text-5xl font-black text-gray-900">Free Forever</h3>
+          <div class="text-8xl font-black text-orange-600 my-8">
+            ETB 0 <span class="text-3xl text-gray-600">/month</span>
+          </div>
+
+          <ul class="text-left text-xl space-y-6 text-gray-700 max-w-lg mx-auto">
+            <li>Unlimited free load posting</li>
+            <li>Only 2–4% fee on booked loads</li>
+            <li>No subscription ever</li>
+            <li>Full GPS tracking + 24/7 support</li>
+          </ul>
+
+          <button class="mt-12 w-full py-8 bg-orange-600 hover:bg-orange-700 text-white text-2xl font-bold rounded-full shadow-2xl hover:scale-105 transition">
+            Start Posting Free Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-300 py-20 px-6">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 text-center md:text-left">
+      <div>
+        <h1 class="text-4xl font-black text-white mb-4">LoadZap</h1>
+        <p class="text-lg">Ethiopia’s fastest-growing digital freight platform</p>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6 text-xl">For Shippers</h4>
+        <a href="#" class="block hover:text-white mb-3">Post Load</a>
+        <a href="#pricing" class="block hover:text-white">Pricing</a>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6 text-xl">For Truck Owners</h4>
+        <a href="#" class="block hover:text-white mb-3">Join Now</a>
+        <a href="#" class="block hover:text-white">Find Loads</a>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-6 text-xl">Company</h4>
+        <a href="#" class="block hover:text-white mb-3">About</a>
+        <a href="#" class="block hover:text-white mb-3">Contact</a>
+        <a href="#" class="block hover:text-white">Privacy</a>
+      </div>
+    </div>
+
+    <div class="text-center mt-16 text-gray-500 text-lg">
+      © 2025 LoadZap Technologies PLC • Addis Ababa, Ethiopia
+    </div>
+  </footer>
+
+</body>
+</html>

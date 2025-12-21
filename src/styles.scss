@@ -1,0 +1,42 @@
+/* You can add global styles to this file, and also import other style files */
+
+$gutter: 1rem; //for primeflex grid system
+@import "assets/layout/styles/layout/layout.scss";
+
+/* PrimeNG */
+@import "../node_modules/primeng/resources/primeng.min.css";
+@import "../node_modules/primeflex/primeflex.scss";
+@import "../node_modules/primeicons/primeicons.css";
+
+/* Code Highlight */
+@import "../node_modules/prismjs/themes/prism-coy.css";
+
+/* Demos */
+@import "assets/demo/styles/flags/flags.css";
+@import "assets/demo/styles/badges.scss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom animations from your original code */
+@keyframes truckLeft { 0% { transform: translateX(-100%) } 100% { transform: translateX(150vw) } }
+@keyframes truckRight { 0% { transform: translateX(100vw) } 100% { transform: translateX(-150%) } }
+@keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-30px) } }
+@keyframes bounceSlow { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-20px) } }
+
+.animate-truck-left { animation: truckLeft 32s linear infinite; }
+.animate-truck-right { animation: truckRight 38s linear infinite reverse; }
+.animate-float { animation: float 8s ease-in-out infinite; }
+.animate-bounce-slow { animation: bounceSlow 3s ease-in-out infinite; }
+@keyframes float-slow {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

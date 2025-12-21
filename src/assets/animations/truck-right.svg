@@ -1,0 +1,19 @@
+<!-- assets/animations/truck-right.svg -->
+<svg width="320" height="180" viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="0.9" transform="scale(-1,1) translate(-320,0)">
+    <rect x="60" y="60" width="180" height="70" rx="12" fill="#E64A19"/>
+    <rect x="80" y="75" width="140" height="50" fill="#FF7043"/>
+    <rect x="200" y="45" width="60" height="85" rx="8" fill="#1565C0"/>
+    <rect x="210" y="55" width="40" height="65" fill="#42A5F5"/>
+    <rect x="215" y="65" width="30" height="25" rx="4" fill="#BBDEFB"/>
+    <circle cx="100" cy="140" r="22" fill="#212121"/>
+    <circle cx="100" cy="140" r="14" fill="#424242"/>
+    <circle cx="220" cy="140" r="22" fill="#212121"/>
+    <circle cx="220" cy="140" r="14" fill="#424242"/>
+    <circle cx="100" cy="140" r="28" stroke="#FB923C" stroke-width="3" fill="none" opacity="0.6"/>
+    <circle cx="220" cy="140" r="28" stroke="#FB923C" stroke-width="3" fill="none" opacity="0.6"/>
+    <rect x="240" y="35" width="8" height="25" fill="#FFEB3B"/>
+    <path d="M240 40 L248 45 L240 50" fill="#4CAF50"/>
+    <path d="M240 45 L248 40 L240 35" fill="#D32F2F"/>
+  </g>
+</svg>

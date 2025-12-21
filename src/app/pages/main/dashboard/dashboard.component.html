@@ -1,0 +1,232 @@
+<div class="grid">
+
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mb-8">
+  <!-- Card 1: Registered Truck Owners -->
+  <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 border border-gray-100">
+    <div class="flex items-center justify-between">
+      <div>
+        <p class="text-gray-500 font-medium text-sm">Registered Truck Owners</p>
+        <p class="text-3xl font-bold text-gray-900 mt-2">1,284</p>
+        <p class="text-green-600 text-sm font-semibold mt-3">+124 new this week</p>
+      </div>
+      <div class="w-14 h-14 bg-blue-100 rounded-full flex items-center justify-center">
+        <i class="pi pi-truck text-2xl text-blue-600"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 2: Approved & Active Drivers -->
+  <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 border border-gray-100">
+    <div class="flex items-center justify-between">
+      <div>
+        <p class="text-gray-500 font-medium text-sm">Approved & Active Drivers</p>
+        <p class="text-3xl font-bold text-gray-900 mt-2">892</p>
+        <p class="text-green-600 text-sm font-semibold mt-3">+68 verified today</p>
+      </div>
+      <div class="w-14 h-14 bg-orange-100 rounded-full flex items-center justify-center">
+        <i class="pi pi-check-circle text-2xl text-orange-600"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3: Pending Approval -->
+  <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 border border-gray-100">
+    <div class="flex items-center justify-between">
+      <div>
+        <p class="text-gray-500 font-medium text-sm">Drivers Awaiting Approval</p>
+        <p class="text-3xl font-bold text-gray-900 mt-2">47</p>
+        <p class="text-amber-600 text-sm font-semibold mt-3">12 urgent</p>
+      </div>
+      <div class="w-14 h-14 bg-amber-100 rounded-full flex items-center justify-center">
+        <i class="pi pi-clock text-2xl text-amber-600"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 4: Total Shippers -->
+  <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 border border-gray-100">
+    <div class="flex items-center justify-between">
+      <div>
+        <p class="text-gray-500 font-medium text-sm">Registered Shippers</p>
+        <p class="text-3xl font-bold text-gray-900 mt-2">3,419</p>
+        <p class="text-green-600 text-sm font-semibold mt-3">+289 this month</p>
+      </div>
+      <div class="w-14 h-14 bg-purple-100 rounded-full flex items-center justify-center">
+        <i class="pi pi-building text-2xl text-purple-600"></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Middle Row: Recent Loads + Top Routes -->
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-8 mb-8">
+  <!-- Recent Loads Table -->
+  <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-100">
+    <div class="flex justify-between items-center mb-6">
+      <h3 class="text-2xl font-bold text-gray-900">Recent Loads</h3>
+      <button class="text-orange-600 hover:text-orange-700 font-medium text-sm">View All →</button>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-left">
+        <thead class="text-xs text-gray-500 uppercase border-b">
+          <tr>
+            <th class="pb-3">Load ID</th>
+            <th class="pb-3">From → To</th>
+            <th class="pb-3">Truck Type</th>
+            <th class="pb-3">Status</th>
+          </tr>
+        </thead>
+        <tbody class="text-gray-700">
+          <tr class="border-b hover:bg-gray-50 transition">
+            <td class="py-4">#LZ-8921</td>
+            <td>Addis Ababa → Mekelle</td>
+            <td>Isuzu NPR</td>
+            <td><span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">Delivered</span></td>
+          </tr>
+          <tr class="border-b hover:bg-gray-50 transition">
+            <td class="py-4">#LZ-8920</td>
+            <td>Dire Dawa → Hawassa</td>
+            <td>Foton 20ft</td>
+            <td><span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-medium">In Transit</span></td>
+          </tr>
+          <tr class="border-b hover:bg-gray-50 transition">
+            <td class="py-4">#LZ-8919</td>
+            <td>Bahir Dar → Jimma</td>
+            <td>Sinotruk</td>
+            <td><span class="px-3 py-1 bg-amber-100 text-amber-700 rounded-full text-xs font-medium">Booked</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Top Performing Routes -->
+  <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-100">
+    <h3 class="text-2xl font-bold text-gray-900 mb-6">Top Performing Routes</h3>
+    <div class="space-y-6">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center">
+            <i class="pi pi-arrow-right text-orange-600"></i>
+          </div>
+          <div>
+            <p class="font-semibold text-gray-900">Addis Ababa → Mekelle</p>
+            <p class="text-sm text-gray-500">482 loads this month</p>
+          </div>
+        </div>
+        <span class="text-2xl font-bold text-orange-600">87%</span>
+      </div>
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center">
+            <i class="pi pi-arrow-right text-blue-600"></i>
+          </div>
+          <div>
+            <p class="font-semibold text-gray-900">Adama → Dire Dawa</p>
+            <p class="text-sm text-gray-500">398 loads</p>
+          </div>
+        </div>
+        <span class="text-2xl font-bold text-blue-600">72%</span>
+      </div>
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center">
+            <i class="pi pi-arrow-right text-green-600"></i>
+          </div>
+          <div>
+            <p class="font-semibold text-gray-900">Hawassa → Shashemene</p>
+            <p class="text-sm text-gray-500">341 loads</p>
+          </div>
+        </div>
+        <span class="text-2xl font-bold text-green-600">65%</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bottom Row: Revenue Chart + Notifications -->
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-8">
+  <!-- Revenue Overview Chart -->
+  <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-100">
+    <h3 class="text-2xl font-bold text-gray-900 mb-6">Revenue Overview (ETB)</h3>
+    <div class="h-80">
+      <!-- Replace with your actual chart (Chart.js, ApexCharts, etc.) -->
+      <canvas id="revenueChart"></canvas>
+    </div>
+  </div>
+
+  <!-- Notifications -->
+  <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-100">
+    <div class="flex justify-between items-center mb-6">
+      <h3 class="text-2xl font-bold text-gray-900">Recent Activity</h3>
+      <span class="text-sm text-gray-500">Last 24 hours</span>
+    </div>
+    <div class="space-y-5">
+      <div class="flex gap-4">
+        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
+          <i class="pi pi-truck text-blue-600"></i>
+        </div>
+        <div>
+          <p class="font-medium text-gray-900">New load posted</p>
+          <p class="text-sm text-gray-600">Addis → Gondar • 15 tons • Isuzu FSR</p>
+          <p class="text-xs text-gray-500 mt-1">2 minutes ago</p>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0">
+          <i class="pi pi-check text-green-600"></i>
+        </div>
+        <div>
+          <p class="font-medium text-gray-900">Driver approved</p>
+          <p class="text-sm text-gray-600">Abebe Kebede • License verified</p>
+          <p class="text-xs text-gray-500 mt-1">15 minutes ago</p>
+        </div>
+      </div>
+      <div class="flex gap-4">
+        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center flex-shrink-0">
+          <i class="pi pi-money-bill text-orange-600"></i>
+        </div>
+        <div>
+          <p class="font-medium text-gray-900">Payment released</p>
+          <p class="text-sm text-gray-600">Load #LZ-8915 • ETB 84,000</p>
+          <p class="text-xs text-gray-500 mt-1">1 hour ago</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Call to Action Banner -->
+<!-- CTA Banner -->
+<div class="mt-12 rounded-3xl bg-gradient-to-r from-orange-500 via-orange-600 to-orange-700 
+            p-10 md:p-14 text-white shadow-[0_20px_40px_rgba(0,0,0,0.15)] relative overflow-hidden">
+
+  <!-- Decorative subtle glow -->
+  <div class="absolute inset-0 bg-white/10 blur-3xl opacity-10 pointer-events-none"></div>
+
+  <div class="relative grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+    <!-- Left Text -->
+    <div>
+      <h2 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight drop-shadow-md">
+        Ethiopia’s #1 Transportation Platform
+      </h2>
+
+      <p class="text-lg md:text-xl text-white/90">
+        Join <span class="font-semibold">8,000+</span> truck owners and 
+        <span class="font-semibold">3,000+</span> shippers already saving 
+        <span class="font-semibold">35%</span> on transport.
+      </p>
+    </div>
+
+    <!-- Right Button -->
+    <div class="text-center md:text-right">
+      <button
+        class="bg-white text-orange-600 px-10 py-4 rounded-full font-bold text-lg shadow-xl
+               hover:shadow-2xl hover:scale-[1.07] active:scale-95
+               transition-all duration-300 ease-out
+               ring-2 ring-white/50 hover:ring-white/80">
+        Go to Live Dashboard →
+      </button>
+    </div>
+  </div>
+</div>
